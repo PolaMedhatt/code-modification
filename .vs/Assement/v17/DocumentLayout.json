@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pola.medhat\\Desktop\\Assement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\controllers\\coachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\controllers\\coachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\repo\\irepo\\icoach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\repo\\irepo\\icoach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\repo\\immplemntion\\coachrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\repo\\immplemntion\\coachrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\repo\\genric repo\\genricrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\repo\\genric repo\\genricrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\controllers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\controllers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\controllers\\competitioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\controllers\\competitioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\database connection\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\database connection\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\dtos\\teamcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\dtos\\teamcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\models\\competion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\models\\competion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\models\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\models\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|c:\\users\\pola.medhat\\desktop\\assement\\assement\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC698F61-3ED0-4AA6-8871-1F983DD8930C}|Assement\\Assement.csproj|solutionrelative:assement\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICoach.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Repo\\IRepo\\ICoach.cs",
+              "RelativeDocumentMoniker": "Assement\\Repo\\IRepo\\ICoach.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Repo\\IRepo\\ICoach.cs",
+              "RelativeToolTip": "Assement\\Repo\\IRepo\\ICoach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:52:31.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assement\\Controllers\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\PlayerController.cs",
+              "RelativeToolTip": "Assement\\Controllers\\PlayerController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:51:03.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Assement\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Assement\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:50:44.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CoachController.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\CoachController.cs",
+              "RelativeDocumentMoniker": "Assement\\Controllers\\CoachController.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\CoachController.cs*",
+              "RelativeToolTip": "Assement\\Controllers\\CoachController.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:41:57.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenricRepo.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Repo\\Genric Repo\\GenricRepo.cs",
+              "RelativeDocumentMoniker": "Assement\\Repo\\Genric Repo\\GenricRepo.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Repo\\Genric Repo\\GenricRepo.cs",
+              "RelativeToolTip": "Assement\\Repo\\Genric Repo\\GenricRepo.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:43:33.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoachRepo.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Repo\\Immplemntion\\CoachRepo.cs",
+              "RelativeDocumentMoniker": "Assement\\Repo\\Immplemntion\\CoachRepo.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Repo\\Immplemntion\\CoachRepo.cs",
+              "RelativeToolTip": "Assement\\Repo\\Immplemntion\\CoachRepo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:42:47.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompetitionController.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\CompetitionController.cs",
+              "RelativeDocumentMoniker": "Assement\\Controllers\\CompetitionController.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\CompetitionController.cs",
+              "RelativeToolTip": "Assement\\Controllers\\CompetitionController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:41:09.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Competion.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Models\\Competion.cs",
+              "RelativeDocumentMoniker": "Assement\\Models\\Competion.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Models\\Competion.cs",
+              "RelativeToolTip": "Assement\\Models\\Competion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:40:35.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Coach.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Models\\Coach.cs",
+              "RelativeDocumentMoniker": "Assement\\Models\\Coach.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Models\\Coach.cs",
+              "RelativeToolTip": "Assement\\Models\\Coach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:40:33.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeamController.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\TeamController.cs",
+              "RelativeDocumentMoniker": "Assement\\Controllers\\TeamController.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Controllers\\TeamController.cs",
+              "RelativeToolTip": "Assement\\Controllers\\TeamController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwDMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:38:58.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TeamCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Dtos\\TeamCreateDto.cs",
+              "RelativeDocumentMoniker": "Assement\\Dtos\\TeamCreateDto.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Dtos\\TeamCreateDto.cs",
+              "RelativeToolTip": "Assement\\Dtos\\TeamCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:38:45.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Assement\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\appsettings.Development.json",
+              "RelativeToolTip": "Assement\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T09:37:54.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Program.cs",
+              "RelativeDocumentMoniker": "Assement\\Program.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Program.cs",
+              "RelativeToolTip": "Assement\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:36:39.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Database Connection\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Assement\\Database Connection\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\Database Connection\\AppDbContext.cs",
+              "RelativeToolTip": "Assement\\Database Connection\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:29:00.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\appsettings.json",
+              "RelativeDocumentMoniker": "Assement\\appsettings.json",
+              "ToolTip": "C:\\Users\\pola.medhat\\Desktop\\Assement\\Assement\\appsettings.json",
+              "RelativeToolTip": "Assement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T06:20:09.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
